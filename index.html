@@ -52,15 +52,16 @@ li p{margin:0;max-width:34em}
 .browser{background:var(--sun)}
 .s3{background:var(--deep);color:#fff}
 .boards{background:var(--sage)}
+.robots{color:#fff}
 .print{background:var(--chile);color:#fff}
 .browser a:focus-visible,.boards a:focus-visible{outline-color:var(--ink)}
 footer{color:#fff;padding:clamp(44px,6vw,80px) var(--pad);display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px 64px}
 footer h2{font-size:clamp(26px,2.4vw,36px);grid-column:1/-1}
 footer p{margin:0}
 footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
-@media(max-width:900px){header{grid-template-columns:minmax(0,1fr)}.browser li,.s3 li,.boards li{grid-column:span 6!important}.n1 li{display:block}}
+@media(max-width:900px){header{grid-template-columns:minmax(0,1fr)}.browser li,.s3 li,.boards li,.robots li{grid-column:span 6!important}.n1 li{display:block}}
 @media(min-width:561px) and (max-width:900px){.n5 li:last-child,.n7 li:last-child{grid-column:1/-1!important}}
-@media(max-width:560px){.browser li,.s3 li,.boards li,.n2 li{grid-column:1/-1!important}figcaption{margin-top:24px}}
+@media(max-width:560px){.browser li,.s3 li,.boards li,.robots li,.n2 li{grid-column:1/-1!important}figcaption{margin-top:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -70,7 +71,7 @@ footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px
 <h1>Things to play, build and print</h1>
 <p class="intro">I’m Enrico Lorenzo, a multimedia artist in Taos, New Mexico. These are free, and the code is here if you want to change them.</p>
 <nav aria-label="Kinds of project">
-<a href="#browser">In your browser</a><a href="#s3">LOLIN S3 Mini Pro</a><a href="#boards">Other screens</a><a href="#print">Print and build</a>
+<a href="#browser">In your browser</a><a href="#s3">LOLIN S3 Mini Pro</a><a href="#boards">Other screens</a><a href="#robots">Robots</a><a href="#print">More to build</a>
 </nav>
 </div>
 <figure>
@@ -196,8 +197,43 @@ footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px
 </li>
 </ul>
 </section>
+<section class="robots" id="robots" aria-labelledby="robots-h">
+<div class="head"><h2 id="robots-h">Robots to print and build</h2><p>Designed and simulated. The beetle is the only one printed so far, and that was an earlier version.</p></div>
+<ul class="n5">
+<li>
+<a class="pic" href="https://github.com/Nrico/four-servo-dog" tabindex="-1" aria-hidden="true"><img src="images/four-servo-dog.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Four-Servo Dog</h3>
+<p>A small dog you drive from your phone. No app to install.</p>
+<p class="go"><a href="https://github.com/Nrico/four-servo-dog" aria-label="See how: Four-Servo Dog">See how</a></p>
+</li>
+<li>
+<a class="pic" href="https://github.com/Nrico/one-motor-dog" tabindex="-1" aria-hidden="true"><img src="images/one-motor-dog.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>One-Motor Dog</h3>
+<p>Press the button on its back and it trots off. No code, soldering or screws.</p>
+<p class="go"><a href="https://github.com/Nrico/one-motor-dog" aria-label="See how: One-Motor Dog">See how</a></p>
+</li>
+<li>
+<a class="pic" href="https://github.com/Nrico/one-motor-beetle" tabindex="-1" aria-hidden="true"><img src="images/one-motor-beetle.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>One-Motor Beetle</h3>
+<p>Flip a switch and a single motor walks all four legs.</p>
+<p class="go"><a href="https://github.com/Nrico/one-motor-beetle" aria-label="See how: One-Motor Beetle">See how</a></p>
+</li>
+<li>
+<a class="pic" href="https://github.com/Nrico/two-servo-walker" tabindex="-1" aria-hidden="true"><img src="images/two-servo-walker.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Two-Servo Walker</h3>
+<p>Four long legs and only two servos. Steer it from your keyboard.</p>
+<p class="go"><a href="https://github.com/Nrico/two-servo-walker" aria-label="See how: Two-Servo Walker">See how</a></p>
+</li>
+<li>
+<a class="pic" href="https://github.com/Nrico/charging-rover" tabindex="-1" aria-hidden="true"><img src="images/charging-rover.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Self-Charging Rover</h3>
+<p>A camera rover and the dock it charges at. The driving program is still to be written.</p>
+<p class="go"><a href="https://github.com/Nrico/charging-rover" aria-label="See how: Self-Charging Rover">See how</a></p>
+</li>
+</ul>
+</section>
 <section class="print" id="print" aria-labelledby="print-h">
-<div class="head"><h2 id="print-h">Print and build</h2></div>
+<div class="head"><h2 id="print-h">More to print and build</h2></div>
 <ul class="n2">
 <li>
 <a class="pic" href="https://nrico.github.io/crank-toys/" tabindex="-1" aria-hidden="true"><img src="images/crank-toys.jpg" width="960" height="600" alt="" loading="lazy"></a>

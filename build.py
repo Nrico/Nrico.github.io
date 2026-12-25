@@ -35,7 +35,14 @@ SECTIONS = [
         item("Screen Hub", "screenhub", "Runs all the little screens around your house from one Mac: weather, news, and notes written to fit.", "screenhub", "See how", GH + "screenhub", alt="Seven small screens showing weather, headlines and a calendar"),
         item("Pico Inky Art Engine", "inky-art", "An e-paper picture that draws itself a new artwork every minute.", "pico-inky-art-engine", "See how", GH + "pico-inky-art-engine", alt="A black and white pattern of looping curves"),
     ]),
-    ("print", "Print and build", "", [
+    ("robots", "Robots to print and build", "Designed and simulated. The beetle is the only one printed so far, and that was an earlier version.", [
+        item("Four-Servo Dog", "four-servo-dog", "A small dog you drive from your phone. No app to install.", "four-servo-dog", "See how", GH + "four-servo-dog"),
+        item("One-Motor Dog", "one-motor-dog", "Press the button on its back and it trots off. No code, soldering or screws.", "one-motor-dog", "See how", GH + "one-motor-dog"),
+        item("One-Motor Beetle", "one-motor-beetle", "Flip a switch and a single motor walks all four legs.", "one-motor-beetle", "See how", GH + "one-motor-beetle"),
+        item("Two-Servo Walker", "two-servo-walker", "Four long legs and only two servos. Steer it from your keyboard.", "two-servo-walker", "See how", GH + "two-servo-walker"),
+        item("Self-Charging Rover", "charging-rover", "A camera rover and the dock it charges at. The driving program is still to be written.", "charging-rover", "See how", GH + "charging-rover"),
+    ]),
+    ("print", "More to print and build", "", [
         item("Crank Toys", "crank-toys", "Four hand-cranked toys to 3D print and snap together: a jackalope, a Santa, a hippogriff and a snowy owl. New designs, tested in simulation so far.", "crank-toys", "Get the files", alt="Four crank toys on turned bases"),
         item("Robot Arm Teacher", "robot-arm", "Move a four-servo arm with your keyboard, record the poses, and watch it repeat them. Bring your own arm. Tested on a pretend board so far.", "RobotArm", "See how", GH + "RobotArm", alt="A red robot arm picking up a green block"),
     ]),
