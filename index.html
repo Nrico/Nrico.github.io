@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enrico Lorenzo: things to play, build and print</title>
+<meta name="description" content="Browser games and tools, tiny screens you can program from a web page, and toys to 3D print. Free, with the code, from Taos, New Mexico.">
+<meta property="og:title" content="Things to play, build and print">
+<meta property="og:description" content="Free projects from Enrico Lorenzo in Taos, New Mexico.">
+<meta property="og:image" content="https://nrico.github.io/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23107a80'/%3E%3Cpath d='M9 7h15v5H14v2h8v4h-8v2h10v5H9z' fill='%23f4b72f'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Bricolage;src:url(fonts/bricolage-grotesque.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--door:#107a80;--deep:#0b2f45;--sun:#f4b72f;--chile:#b5342a;--sage:#c5d3c0;--ink:#14222b;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 18px/1.5 Bricolage,"Avenir Next",system-ui,sans-serif;color:var(--ink);background:var(--door)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:4px solid var(--sun);outline-offset:3px;border-radius:4px}
+.sun a:focus-visible{outline-color:var(--ink)}
+h1,h2,h3{font-weight:800;line-height:1;margin:0;text-wrap:balance}
+header{color:#fff;padding:clamp(28px,5vw,64px) var(--pad) clamp(40px,6vw,80px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,80px);align-items:center}
+h1{font-size:clamp(44px,6.6vw,104px);letter-spacing:-.03em}
+header .intro{font-size:clamp(18px,1.5vw,22px);max-width:32em;margin:24px 0 0}
+nav{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 24px;font-weight:600}
+nav a{text-underline-offset:5px;text-decoration-thickness:2px;padding:6px 0}
+figure{margin:0}
+.frame{display:block;width:100%;padding:clamp(12px,2.2vw,30px);background:#fbfbf8;border:0;box-shadow:0 14px 0 rgba(6,52,58,.45);cursor:pointer}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;background:#222324}
+figcaption{margin-top:30px;max-width:40em}
+section{padding:clamp(44px,6vw,88px) var(--pad)}
+.head{display:flex;flex-wrap:wrap;gap:10px 48px;align-items:end;margin-bottom:clamp(24px,3vw,44px)}
+h2{font-size:clamp(32px,4.2vw,64px);letter-spacing:-.025em}
+.head p{margin:0;max-width:34em;padding-bottom:.25em}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:clamp(28px,3vw,48px) clamp(20px,2.4vw,40px);grid-template-columns:repeat(12,minmax(0,1fr))}
+li{grid-column:span 4}
+.n5 li:nth-child(-n+2),.n7 li:nth-child(1){grid-column:span 6}
+.n7 li:nth-child(2){grid-column:span 6}
+.n7 li:nth-child(n+3){grid-column:span 4}
+.n7 li:nth-child(n+6){grid-column:span 6}
+.n4 li{grid-column:span 6}
+.n1 li{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:clamp(24px,4vw,64px);grid-template-rows:1fr auto auto 1fr}
+.n1 .pic{grid-row:1/5}.n1 h3{align-self:end}
+.pic{display:block;overflow:hidden;background:var(--deep)}
+.pic img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+h3{font-size:clamp(22px,1.9vw,30px);margin:16px 0 6px;letter-spacing:-.01em}
+li p{margin:0;max-width:34em}
+.go{display:flex;gap:22px;margin-top:10px;align-items:center}
+.go a{font-weight:700;padding:7px 0;text-decoration-thickness:2px;text-underline-offset:5px}
+.go .code{font-weight:400}
+.browser{background:var(--sun)}
+.s3{background:var(--deep);color:#fff}
+.boards{background:var(--sage)}
+.print{background:var(--chile);color:#fff}
+.browser a:focus-visible,.boards a:focus-visible{outline-color:var(--ink)}
+footer{color:#fff;padding:clamp(44px,6vw,80px) var(--pad);display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px 64px}
+footer h2{font-size:clamp(26px,2.4vw,36px);grid-column:1/-1}
+footer p{margin:0}
+footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
+@media(max-width:900px){header{grid-template-columns:minmax(0,1fr)}.browser li,.s3 li,.boards li{grid-column:span 6!important}.n1 li{display:block}}
+@media(min-width:561px) and (max-width:900px){.n5 li:last-child,.n7 li:last-child{grid-column:1/-1!important}}
+@media(max-width:560px){.browser li,.s3 li,.boards li{grid-column:1/-1!important}figcaption{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div>
+<h1>Things to play, build and print</h1>
+<p class="intro">I’m Enrico Lorenzo, a multimedia artist in Taos, New Mexico. These are free, and the code is here if you want to change them.</p>
+<nav aria-label="Kinds of project">
+<a href="#browser">In your browser</a><a href="#s3">LOLIN S3 Mini Pro</a><a href="#boards">Other screens</a><a href="#print">3D printing</a>
+</nav>
+</div>
+<figure>
+<button class="frame" type="button" aria-label="Draw another picture"><canvas width="296" height="128" role="img" aria-label="An abstract pattern of white loops on black"></canvas></button>
+<figcaption>This picture is made up as you watch, by the same equation as my <a href="https://github.com/Nrico/pico-inky-art-engine">e-paper art engine</a>. Click it for another.</figcaption>
+</figure>
+</header>
+<main>
+<section class="browser" id="browser" aria-labelledby="browser-h">
+<div class="head"><h2 id="browser-h">Open in your browser</h2><p>Nothing to buy or install.</p></div>
+<ul class="n5">
+<li>
+<a class="pic" href="https://nrico.github.io/ukulele-buddy/" tabindex="-1" aria-hidden="true"><img src="images/ukulele-buddy.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Ukulele Buddy</h3>
+<p>Hear a song, strum along, or let it listen while you play.</p>
+<p class="go"><a href="https://nrico.github.io/ukulele-buddy/" aria-label="Play: Ukulele Buddy">Play</a><a class="code" href="https://github.com/Nrico/ukulele-buddy" aria-label="Code for Ukulele Buddy">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/workday-seven/" tabindex="-1" aria-hidden="true"><img src="images/workday-seven.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Workday Seven</h3>
+<p>A seven-minute movement break you can do in your office with the door shut.</p>
+<p class="go"><a href="https://nrico.github.io/workday-seven/" aria-label="Start: Workday Seven">Start</a><a class="code" href="https://github.com/Nrico/workday-seven" aria-label="Code for Workday Seven">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/computer-confidence/" tabindex="-1" aria-hidden="true"><img src="images/computer-confidence.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Computer Confidence</h3>
+<p>Five short games that teach the mouse, files, typing and staying safe.</p>
+<p class="go"><a href="https://nrico.github.io/computer-confidence/" aria-label="Play: Computer Confidence">Play</a><a class="code" href="https://github.com/Nrico/computer-confidence" aria-label="Code for Computer Confidence">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/analog-instruments/" tabindex="-1" aria-hidden="true"><img src="images/analog-instruments.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Analog Instruments</h3>
+<p>A working slide rule, abacus, sextant and more, with the mechanisms showing.</p>
+<p class="go"><a href="https://nrico.github.io/analog-instruments/" aria-label="Explore: Analog Instruments">Explore</a><a class="code" href="https://github.com/Nrico/analog-instruments" aria-label="Code for Analog Instruments">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/CarbideCreateConverter/" tabindex="-1" aria-hidden="true"><img src="images/linocut.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Linocut Cutter</h3>
+<p>Turns a black and white drawing into a cutting file for a desktop CNC.</p>
+<p class="go"><a href="https://nrico.github.io/CarbideCreateConverter/" aria-label="Open: Linocut Cutter">Open</a><a class="code" href="https://github.com/Nrico/CarbideCreateConverter" aria-label="Code for Linocut Cutter">Code</a></p>
+</li>
+</ul>
+</section>
+<section class="s3" id="s3" aria-labelledby="s3-h">
+<div class="head"><h2 id="s3-h">Put on a LOLIN S3 Mini Pro</h2><p>One small board with a tiny screen, three buttons and a motion sensor. Each project installs from its web page with a USB cable.</p></div>
+<ul class="n7">
+<li>
+<a class="pic" href="https://nrico.github.io/neon-games/" tabindex="-1" aria-hidden="true"><img src="images/neon-installer.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Neon games</h3>
+<p>Seventeen games in three collections: arcade, Miami and space.</p>
+<p class="go"><a href="https://nrico.github.io/neon-games/" aria-label="Install: Neon games">Install</a><a class="code" href="https://github.com/Nrico/neon-games" aria-label="Code for Neon games">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/forest-friends/" tabindex="-1" aria-hidden="true"><img src="images/forest-friends.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Forest Friends</h3>
+<p>A meadow of little animals that carry on without you.</p>
+<p class="go"><a href="https://nrico.github.io/forest-friends/" aria-label="Install: Forest Friends">Install</a><a class="code" href="https://github.com/Nrico/forest-friends" aria-label="Code for Forest Friends">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/curls/" tabindex="-1" aria-hidden="true"><img src="images/curls.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Curls</h3>
+<p>A character with springy hair who reacts when you move the board.</p>
+<p class="go"><a href="https://nrico.github.io/curls/" aria-label="Install: Curls">Install</a><a class="code" href="https://github.com/Nrico/curls" aria-label="Code for Curls">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/pocket-explorer/" tabindex="-1" aria-hidden="true"><img src="images/pocket-explorer.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Pocket Explorer</h3>
+<p>Travel tools and a radio creature game, with a bigger view on your phone.</p>
+<p class="go"><a href="https://nrico.github.io/pocket-explorer/" aria-label="Install: Pocket Explorer">Install</a><a class="code" href="https://github.com/Nrico/pocket-explorer" aria-label="Code for Pocket Explorer">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/fm-worlds/" tabindex="-1" aria-hidden="true"><img src="images/fm-worlds.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>FM Worlds</h3>
+<p>Music that writes itself. Tilt the board to steer it and listen on your phone.</p>
+<p class="go"><a href="https://nrico.github.io/fm-worlds/" aria-label="Install: FM Worlds">Install</a><a class="code" href="https://github.com/Nrico/fm-worlds" aria-label="Code for FM Worlds">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/motion-garden/" tabindex="-1" aria-hidden="true"><img src="images/motion-garden.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Motion Garden</h3>
+<p>An instrument you play by moving it, with your phone as the speaker.</p>
+<p class="go"><a href="https://nrico.github.io/motion-garden/" aria-label="Install: Motion Garden">Install</a><a class="code" href="https://github.com/Nrico/motion-garden" aria-label="Code for Motion Garden">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/molecule-sim/" tabindex="-1" aria-hidden="true"><img src="images/molecule-sim.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Molecule Sim</h3>
+<p>Eleven little simulations of molecules, waves and patterns.</p>
+<p class="go"><a href="https://nrico.github.io/molecule-sim/" aria-label="Install: Molecule Sim">Install</a><a class="code" href="https://github.com/Nrico/molecule-sim" aria-label="Code for Molecule Sim">Code</a></p>
+</li>
+</ul>
+</section>
+<section class="boards" id="boards" aria-labelledby="boards-h">
+<div class="head"><h2 id="boards-h">Put on other small screens</h2><p>Each page says which board to buy.</p></div>
+<ul class="n4">
+<li>
+<a class="pic" href="https://nrico.github.io/cyd-instruments/" tabindex="-1" aria-hidden="true"><img src="images/cyd-instruments.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Yellow Board Instruments</h3>
+<p>A touch piano, slide pad and drum pad that play through a Bluetooth speaker.</p>
+<p class="go"><a href="https://nrico.github.io/cyd-instruments/" aria-label="Install: Yellow Board Instruments">Install</a><a class="code" href="https://github.com/Nrico/cyd-instruments" aria-label="Code for Yellow Board Instruments">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://nrico.github.io/cell-life/" tabindex="-1" aria-hidden="true"><img src="images/cell-life.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Cell Life</h3>
+<p>A drop of pond water where cells feed, divide and catch viruses.</p>
+<p class="go"><a href="https://nrico.github.io/cell-life/" aria-label="Install: Cell Life">Install</a><a class="code" href="https://github.com/Nrico/cell-life" aria-label="Code for Cell Life">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://github.com/Nrico/desk-companion" tabindex="-1" aria-hidden="true"><img src="images/desk-companion.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Desk Companion</h3>
+<p>A character with big eyes who asks small questions and remembers the answers.</p>
+<p class="go"><a href="https://github.com/Nrico/desk-companion" aria-label="See how: Desk Companion">See how</a></p>
+</li>
+<li>
+<a class="pic" href="https://github.com/Nrico/pico-inky-art-engine" tabindex="-1" aria-hidden="true"><img src="images/inky-art.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Pico Inky Art Engine</h3>
+<p>An e-paper picture that draws itself a new artwork every minute.</p>
+<p class="go"><a href="https://github.com/Nrico/pico-inky-art-engine" aria-label="See how: Pico Inky Art Engine">See how</a></p>
+</li>
+</ul>
+</section>
+<section class="print" id="print" aria-labelledby="print-h">
+<div class="head"><h2 id="print-h">Print and build</h2></div>
+<ul class="n1">
+<li>
+<a class="pic" href="https://nrico.github.io/crank-toys/" tabindex="-1" aria-hidden="true"><img src="images/crank-toys.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Crank Toys</h3>
+<p>Four hand-cranked toys to 3D print and snap together: a jackalope, a Santa, a hippogriff and a snowy owl. New designs, tested in simulation so far.</p>
+<p class="go"><a href="https://nrico.github.io/crank-toys/" aria-label="Get the files: Crank Toys">Get the files</a><a class="code" href="https://github.com/Nrico/crank-toys" aria-label="Code for Crank Toys">Code</a></p>
+</li>
+</ul>
+</section>
+</main>
+<footer>
+<h2>More of my work</h2>
+<p><a href="https://enricolorenzo.com">enricolorenzo.com</a><br>All my digital projects</p>
+<p><a href="https://enricotrujillo.com">enricotrujillo.com</a><br>Paintings</p>
+<p><a href="https://github.com/Nrico?tab=repositories">github.com/Nrico</a><br>Code for everything here</p>
+<p><a href="https://taosarts.org">taosarts.org</a><br>Taos art and artists</p>
+</footer>
+<script>
+// A port of generate_radial_attractor() from pico-inky-art-engine, at the same
+// 296 x 128 dots. It rolls again when the result is nearly blank.
+(function () {
+  const canvas = document.querySelector('canvas'), ctx = canvas.getContext('2d');
+  const W = 296, H = 128, STEPS = 60000, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+  let job = 0;
+  function roll() {
+    const r = () => Math.random() * 4 - 2;
+    return { a: r(), b: r(), c: r(), d: r(), folds: 3 + Math.floor(Math.random() * 4), x: .1, y: .1, buf: new Uint8Array(W * H), lit: 0 };
+  }
+  function advance(s, n) {
+    for (let i = 0; i < n; i++) {
+      const x = Math.sin(s.a * s.y) + s.c * Math.cos(s.a * s.x), y = Math.sin(s.b * s.x) + s.d * Math.cos(s.b * s.y);
+      s.x = x; s.y = y;
+      const t = Math.atan2(y, x), m = Math.hypot(x, y);
+      for (let f = 0; f < s.folds; f++) {
+        const u = t + f * 2 * Math.PI / s.folds, px = Math.trunc(W / 2 + Math.cos(u) * m * W / 6), py = Math.trunc(H / 2 + Math.sin(u) * m * H / 6);
+        if (px >= 0 && px < W && py >= 0 && py < H) { const k = py * W + px; if (!s.buf[k]) s.lit++; s.buf[k] = Math.min(255, s.buf[k] + 51); }
+      }
+    }
+  }
+  function paint(s) {
+    const im = ctx.createImageData(W, H);
+    for (let k = 0; k < W * H; k++) {
+      const on = s.buf[k] > Math.floor(BAYER[(k / W | 0) % 4][k % W % 4] * 255 / 16);
+      im.data.set(on ? [230, 230, 222, 255] : [34, 35, 36, 255], k * 4);
+    }
+    ctx.putImageData(im, 0, 0);
+  }
+  function next() {
+    const mine = ++job;
+    let s;
+    for (let tries = 0; tries < 60; tries++) {
+      const test = roll(), copy = Object.assign({}, test, { buf: new Uint8Array(W * H) });
+      advance(copy, 12000);
+      s = test;
+      const solid = copy.buf.filter(v => v > 101).length;
+      if (solid > 1200 && copy.lit < 11000) break;
+    }
+    if (still) { advance(s, STEPS); paint(s); return; }
+    let done = 0;
+    (function frame() {
+      if (mine !== job) return;
+      const n = Math.max(150, done * .035 | 0);
+      advance(s, n); done += n; paint(s);
+      if (done < STEPS) requestAnimationFrame(frame);
+    })();
+  }
+  document.querySelector('.frame').addEventListener('click', next);
+  next();
+})();
+</script>
+</body>
+</html>

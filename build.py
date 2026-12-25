@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Writes index.html. Edit the lists below, then run: python3 build.py"""
+import html
+import pathlib
+
+GH = "https://github.com/Nrico/"
+PAGES = "https://nrico.github.io/"
+
+
+def item(name, picture, text, repo, action="Open", url=None, alt=""):
+    return dict(name=name, picture=picture, text=text, url=url or PAGES + repo + "/", repo=repo, action=action, alt=alt)
+
+
+SECTIONS = [
+    ("browser", "Open in your browser", "Nothing to buy or install.", [
+        item("Ukulele Buddy", "ukulele-buddy", "Hear a song, strum along, or let it listen while you play.", "ukulele-buddy", "Play", alt="The songbook page with a drawing of a ukulele"),
+        item("Workday Seven", "workday-seven", "A seven-minute movement break you can do in your office with the door shut.", "workday-seven", "Start", alt="An illustrated office worker doing jumping jacks beside a closed door"),
+        item("Computer Confidence", "computer-confidence", "Five short games that teach the mouse, files, typing and staying safe.", "computer-confidence", "Play", alt="A list of beginner computer games"),
+        item("Analog Instruments", "analog-instruments", "A working slide rule, abacus, sextant and more, with the mechanisms showing.", "analog-instruments", "Explore", alt="An index of historical instruments"),
+        item("Linocut Cutter", "linocut", "Turns a black and white drawing into a cutting file for a desktop CNC.", "CarbideCreateConverter", "Open", alt="A simulated carved block beside the print it makes"),
+    ]),
+    ("s3", "Put on a LOLIN S3 Mini Pro", "One small board with a tiny screen, three buttons and a motion sensor. Each project installs from its web page with a USB cable.", [
+        item("Neon games", "neon-installer", "Seventeen games in three collections: arcade, Miami and space.", "neon-games", "Install", alt="Three neon game collections side by side"),
+        item("Forest Friends", "forest-friends", "A meadow of little animals that carry on without you.", "forest-friends", "Install", alt="Drawings of woodland animals in a meadow"),
+        item("Curls", "curls", "A character with springy hair who reacts when you move the board.", "curls", "Install", alt="A curly-haired character on the board's screen"),
+        item("Pocket Explorer", "pocket-explorer", "Travel tools and a radio creature game, with a bigger view on your phone.", "pocket-explorer", "Install", alt="The board beside its phone page"),
+        item("FM Worlds", "fm-worlds", "Music that writes itself. Tilt the board to steer it and listen on your phone.", "fm-worlds", "Install", alt="The board beside its glowing phone page"),
+        item("Motion Garden", "motion-garden", "An instrument you play by moving it, with your phone as the speaker.", "motion-garden", "Install", alt="The board beside its phone page"),
+        item("Molecule Sim", "molecule-sim", "Eleven little simulations of molecules, waves and patterns.", "molecule-sim", "Install", alt="Six colorful simulation screens"),
+    ]),
+    ("boards", "Put on other small screens", "Each page says which board to buy.", [
+        item("Yellow Board Instruments", "cyd-instruments", "A touch piano, slide pad and drum pad that play through a Bluetooth speaker.", "cyd-instruments", "Install", alt="Three touch instruments on yellow boards"),
+        item("Cell Life", "cell-life", "A drop of pond water where cells feed, divide and catch viruses.", "cell-life", "Install", alt="Cells moving on a small dark screen"),
+        item("Desk Companion", "desk-companion", "A character with big eyes who asks small questions and remembers the answers.", "desk-companion", "See how", GH + "desk-companion", alt="Two square eyes above the question: movie marathon or a quiet read this evening?"),
+        item("Pico Inky Art Engine", "inky-art", "An e-paper picture that draws itself a new artwork every minute.", "pico-inky-art-engine", "See how", GH + "pico-inky-art-engine", alt="A black and white pattern of looping curves"),
+    ]),
+    ("print", "Print and build", "", [
+        item("Crank Toys", "crank-toys", "Four hand-cranked toys to 3D print and snap together: a jackalope, a Santa, a hippogriff and a snowy owl. New designs, tested in simulation so far.", "crank-toys", "Get the files", alt="Four crank toys on turned bases"),
+    ]),
+]
+
+
+def card(p):
+    e = html.escape
+    code = "" if p["url"].startswith(GH) else f'<a class="code" href="{GH}{p["repo"]}" aria-label="Code for {e(p["name"])}">Code</a>'
+    return f"""<li>
+<a class="pic" href="{p['url']}" tabindex="-1" aria-hidden="true"><img src="images/{p['picture']}.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>{e(p['name'])}</h3>
+<p>{e(p['text'])}</p>
+<p class="go"><a href="{p['url']}" aria-label="{e(p['action'])}: {e(p['name'])}">{e(p['action'])}</a>{code}</p>
+</li>"""
+
+
+def section(key, title, lead, items):
+    lead = f"<p>{html.escape(lead)}</p>" if lead else ""
+    return f"""<section class="{key}" id="{key}" aria-labelledby="{key}-h">
+<div class="head"><h2 id="{key}-h">{html.escape(title)}</h2>{lead}</div>
+<ul class="n{len(items)}">
+{chr(10).join(card(i) for i in items)}
+</ul>
+</section>"""
+
+
+root = pathlib.Path(__file__).resolve().parent
+page = (root / "template.html").read_text().replace("<!-- SECTIONS -->", "\n".join(section(*s) for s in SECTIONS))
+(root / "index.html").write_text(page)
+print("index.html written,", sum(len(s[3]) for s in SECTIONS), "projects")
