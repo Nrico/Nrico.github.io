@@ -39,7 +39,7 @@ li{grid-column:span 4}
 .n7 li:nth-child(2){grid-column:span 6}
 .n7 li:nth-child(n+3){grid-column:span 4}
 .n7 li:nth-child(n+6){grid-column:span 6}
-.n4 li{grid-column:span 6}
+.n4 li,.n2 li{grid-column:span 6}
 .n1 li{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:clamp(24px,4vw,64px);grid-template-rows:1fr auto auto 1fr}
 .n1 .pic{grid-row:1/5}.n1 h3{align-self:end}
 .pic{display:block;overflow:hidden;background:var(--deep)}
@@ -60,7 +60,7 @@ footer p{margin:0}
 footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
 @media(max-width:900px){header{grid-template-columns:minmax(0,1fr)}.browser li,.s3 li,.boards li{grid-column:span 6!important}.n1 li{display:block}}
 @media(min-width:561px) and (max-width:900px){.n5 li:last-child,.n7 li:last-child{grid-column:1/-1!important}}
-@media(max-width:560px){.browser li,.s3 li,.boards li{grid-column:1/-1!important}figcaption{margin-top:24px}}
+@media(max-width:560px){.browser li,.s3 li,.boards li,.n2 li{grid-column:1/-1!important}figcaption{margin-top:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -70,7 +70,7 @@ footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px
 <h1>Things to play, build and print</h1>
 <p class="intro">I’m Enrico Lorenzo, a multimedia artist in Taos, New Mexico. These are free, and the code is here if you want to change them.</p>
 <nav aria-label="Kinds of project">
-<a href="#browser">In your browser</a><a href="#s3">LOLIN S3 Mini Pro</a><a href="#boards">Other screens</a><a href="#print">3D printing</a>
+<a href="#browser">In your browser</a><a href="#s3">LOLIN S3 Mini Pro</a><a href="#boards">Other screens</a><a href="#print">Print and build</a>
 </nav>
 </div>
 <figure>
@@ -163,7 +163,7 @@ footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px
 </section>
 <section class="boards" id="boards" aria-labelledby="boards-h">
 <div class="head"><h2 id="boards-h">Put on other small screens</h2><p>Each page says which board to buy.</p></div>
-<ul class="n4">
+<ul class="n5">
 <li>
 <a class="pic" href="https://nrico.github.io/cyd-instruments/" tabindex="-1" aria-hidden="true"><img src="images/cyd-instruments.jpg" width="960" height="600" alt="" loading="lazy"></a>
 <h3>Yellow Board Instruments</h3>
@@ -183,6 +183,12 @@ footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px
 <p class="go"><a href="https://github.com/Nrico/desk-companion" aria-label="See how: Desk Companion">See how</a></p>
 </li>
 <li>
+<a class="pic" href="https://github.com/Nrico/screenhub" tabindex="-1" aria-hidden="true"><img src="images/screenhub.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Screen Hub</h3>
+<p>Runs all the little screens around your house from one Mac: weather, news, and notes written to fit.</p>
+<p class="go"><a href="https://github.com/Nrico/screenhub" aria-label="See how: Screen Hub">See how</a></p>
+</li>
+<li>
 <a class="pic" href="https://github.com/Nrico/pico-inky-art-engine" tabindex="-1" aria-hidden="true"><img src="images/inky-art.jpg" width="960" height="600" alt="" loading="lazy"></a>
 <h3>Pico Inky Art Engine</h3>
 <p>An e-paper picture that draws itself a new artwork every minute.</p>
@@ -192,12 +198,18 @@ footer a{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px
 </section>
 <section class="print" id="print" aria-labelledby="print-h">
 <div class="head"><h2 id="print-h">Print and build</h2></div>
-<ul class="n1">
+<ul class="n2">
 <li>
 <a class="pic" href="https://nrico.github.io/crank-toys/" tabindex="-1" aria-hidden="true"><img src="images/crank-toys.jpg" width="960" height="600" alt="" loading="lazy"></a>
 <h3>Crank Toys</h3>
 <p>Four hand-cranked toys to 3D print and snap together: a jackalope, a Santa, a hippogriff and a snowy owl. New designs, tested in simulation so far.</p>
 <p class="go"><a href="https://nrico.github.io/crank-toys/" aria-label="Get the files: Crank Toys">Get the files</a><a class="code" href="https://github.com/Nrico/crank-toys" aria-label="Code for Crank Toys">Code</a></p>
+</li>
+<li>
+<a class="pic" href="https://github.com/Nrico/RobotArm" tabindex="-1" aria-hidden="true"><img src="images/robot-arm.jpg" width="960" height="600" alt="" loading="lazy"></a>
+<h3>Robot Arm Teacher</h3>
+<p>Move a four-servo arm with your keyboard, record the poses, and watch it repeat them. Bring your own arm. Tested on a pretend board so far.</p>
+<p class="go"><a href="https://github.com/Nrico/RobotArm" aria-label="See how: Robot Arm Teacher">See how</a></p>
 </li>
 </ul>
 </section>

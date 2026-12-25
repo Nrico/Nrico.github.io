@@ -32,10 +32,12 @@ SECTIONS = [
         item("Yellow Board Instruments", "cyd-instruments", "A touch piano, slide pad and drum pad that play through a Bluetooth speaker.", "cyd-instruments", "Install", alt="Three touch instruments on yellow boards"),
         item("Cell Life", "cell-life", "A drop of pond water where cells feed, divide and catch viruses.", "cell-life", "Install", alt="Cells moving on a small dark screen"),
         item("Desk Companion", "desk-companion", "A character with big eyes who asks small questions and remembers the answers.", "desk-companion", "See how", GH + "desk-companion", alt="Two square eyes above the question: movie marathon or a quiet read this evening?"),
+        item("Screen Hub", "screenhub", "Runs all the little screens around your house from one Mac: weather, news, and notes written to fit.", "screenhub", "See how", GH + "screenhub", alt="Seven small screens showing weather, headlines and a calendar"),
         item("Pico Inky Art Engine", "inky-art", "An e-paper picture that draws itself a new artwork every minute.", "pico-inky-art-engine", "See how", GH + "pico-inky-art-engine", alt="A black and white pattern of looping curves"),
     ]),
     ("print", "Print and build", "", [
         item("Crank Toys", "crank-toys", "Four hand-cranked toys to 3D print and snap together: a jackalope, a Santa, a hippogriff and a snowy owl. New designs, tested in simulation so far.", "crank-toys", "Get the files", alt="Four crank toys on turned bases"),
+        item("Robot Arm Teacher", "robot-arm", "Move a four-servo arm with your keyboard, record the poses, and watch it repeat them. Bring your own arm. Tested on a pretend board so far.", "RobotArm", "See how", GH + "RobotArm", alt="A red robot arm picking up a green block"),
     ]),
 ]
 
