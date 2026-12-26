@@ -35,8 +35,8 @@ SECTIONS = [
         item("Screen Hub", "screenhub", "Runs all the little screens around your house from one Mac: weather, news, and notes written to fit.", "screenhub", "See how", GH + "screenhub", alt="Seven small screens showing weather, headlines and a calendar"),
         item("Pico Inky Art Engine", "inky-art", "An e-paper picture that draws itself a new artwork every minute.", "pico-inky-art-engine", "See how", GH + "pico-inky-art-engine", alt="A black and white pattern of looping curves"),
     ]),
-    ("robots", "Robots to print and build", "Designed and simulated. The beetle is the only one printed so far, and that was an earlier version.", [
-        item("Yeti Buddy", "yeti-buddy", "A white desk yeti with a tiny screen for a face. He turns to look around and his belly glows with his mood.", "yeti-buddy", "Meet him", alt="Three white yetis with glowing bellies and different faces"),
+    ("robots", "Robots to print and build", "Yeti Buddy is printed and working. An early beetle has been printed too. The rest are designed and simulated.", [
+        item("Yeti Buddy", "yeti-buddy", "A white desk yeti with a tiny screen for a face. He turns to look around and his belly glows with his mood.", "yeti-buddy", "Meet him", alt="A printed white yeti on a wooden table, his face lit up and his belly glowing blue-violet"),
         item("Four-Servo Dog", "four-servo-dog", "A small dog you drive from your phone. No app to install.", "four-servo-dog", "See how", GH + "four-servo-dog"),
         item("One-Motor Dog", "one-motor-dog", "Press the button on its back and it trots off. No code, soldering or screws.", "one-motor-dog", "See how", GH + "one-motor-dog"),
         item("One-Motor Beetle", "one-motor-beetle", "Flip a switch and a single motor walks all four legs.", "one-motor-beetle", "See how", GH + "one-motor-beetle"),
