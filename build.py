@@ -36,6 +36,7 @@ SECTIONS = [
         item("Pico Inky Art Engine", "inky-art", "An e-paper picture that draws itself a new artwork every minute.", "pico-inky-art-engine", "See how", GH + "pico-inky-art-engine", alt="A black and white pattern of looping curves"),
     ]),
     ("robots", "Robots to print and build", "Designed and simulated. The beetle is the only one printed so far, and that was an earlier version.", [
+        item("Yeti Buddy", "yeti-buddy", "A white desk yeti with a tiny screen for a face. He turns to look around and his belly glows with his mood.", "yeti-buddy", "Meet him", alt="Three white yetis with glowing bellies and different faces"),
         item("Four-Servo Dog", "four-servo-dog", "A small dog you drive from your phone. No app to install.", "four-servo-dog", "See how", GH + "four-servo-dog"),
         item("One-Motor Dog", "one-motor-dog", "Press the button on its back and it trots off. No code, soldering or screws.", "one-motor-dog", "See how", GH + "one-motor-dog"),
         item("One-Motor Beetle", "one-motor-beetle", "Flip a switch and a single motor walks all four legs.", "one-motor-beetle", "See how", GH + "one-motor-beetle"),
