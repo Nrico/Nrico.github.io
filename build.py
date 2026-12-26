@@ -41,6 +41,8 @@ SECTIONS = [
         item("One-Motor Beetle", "one-motor-beetle", "Flip a switch and a single motor walks all four legs.", "one-motor-beetle", "See how", GH + "one-motor-beetle"),
         item("Two-Servo Walker", "two-servo-walker", "Four long legs and only two servos. Steer it from your keyboard.", "two-servo-walker", "See how", GH + "two-servo-walker"),
         item("Self-Charging Rover", "charging-rover", "A camera rover and the dock it charges at. The driving program is still to be written.", "charging-rover", "See how", GH + "charging-rover"),
+        item("Snap-Together Arm", "snap-arm-esp32", "Picks up a cork and drops it in a saucer. Ordinary hobby servos, a tiny screen, and your phone to drive it.", "snap-arm-esp32", "See how", GH + "snap-arm-esp32"),
+        item("Snap-Together Arm, CyberBrick version", "snap-arm-cyberbrick", "Two fingers close from the sides. Built on Bambu Lab's CyberBrick parts, with no soldering.", "snap-arm-cyberbrick", "See how", GH + "snap-arm-cyberbrick"),
     ]),
     ("print", "More to print and build", "", [
         item("Crank Toys", "crank-toys", "Four hand-cranked toys to 3D print and snap together: a jackalope, a Santa, a hippogriff and a snowy owl. New designs, tested in simulation so far.", "crank-toys", "Get the files", alt="Four crank toys on turned bases"),
