@@ -33,6 +33,7 @@ SECTIONS = [
     ("boards", "Put on other small screens", "Each page says which board to buy.", [
         item("Yellow Board Instruments", "cyd-instruments", "A touch piano, slide pad and drum pad that play through a Bluetooth speaker.", "cyd-instruments", "Install", alt="Three touch instruments on yellow boards"),
         item("Cell Life", "cell-life", "A drop of pond water where cells feed, divide and catch viruses.", "cell-life", "Install", alt="Cells moving on a small dark screen"),
+        item("Pico Aquarium", "pico-aquarium", "A fish tank where everything hunts, breeds and dies on its own. Runs in your browser too.", "pico-aquarium", "Watch", alt="A green pixel predator with a red eye chasing a school of small fish"),
         item("Desk Companion", "desk-companion", "A character with big eyes who asks small questions and remembers the answers.", "desk-companion", "See how", GH + "desk-companion", alt="Two square eyes above the question: movie marathon or a quiet read this evening?"),
         item("Screen Hub", "screenhub", "Runs all the little screens around your house from one Mac: weather, news, and notes written to fit.", "screenhub", "See how", GH + "screenhub", alt="Seven small screens showing weather, headlines and a calendar"),
         item("Pico Inky Art Engine", "inky-art", "An e-paper picture that draws itself a new artwork every minute.", "pico-inky-art-engine", "See how", GH + "pico-inky-art-engine", alt="A black and white pattern of looping curves"),
