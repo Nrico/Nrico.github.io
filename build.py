@@ -14,6 +14,7 @@ def item(name, picture, text, repo, action="Open", url=None, alt=""):
 SECTIONS = [
     ("browser", "Open in your browser", "Nothing to buy or install.", [
         item("Ukulele Buddy", "ukulele-buddy", "Hear a song, strum along, or let it listen while you play.", "ukulele-buddy", "Play", alt="The songbook page with a drawing of a ukulele"),
+        item("MIDI Instruments", "midi-instruments", "Two synths, two grooveboxes and a light show. Plug in a MIDI keyboard or use your computer keys.", "midi-instruments", "Play", alt="A groovebox with lit pads, knobs and piano keys"),
         item("Workday Seven", "workday-seven", "A seven-minute movement break you can do in your office with the door shut.", "workday-seven", "Start", alt="An illustrated office worker doing jumping jacks beside a closed door"),
         item("Computer Confidence", "computer-confidence", "Five short games that teach the mouse, files, typing and staying safe.", "computer-confidence", "Play", alt="A list of beginner computer games"),
         item("Analog Instruments", "analog-instruments", "A working slide rule, abacus, sextant and more, with the mechanisms showing.", "analog-instruments", "Explore", alt="An index of historical instruments"),
