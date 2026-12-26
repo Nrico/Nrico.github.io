@@ -17,7 +17,7 @@ SECTIONS = [
         item("Workday Seven", "workday-seven", "A seven-minute movement break you can do in your office with the door shut.", "workday-seven", "Start", alt="An illustrated office worker doing jumping jacks beside a closed door"),
         item("Computer Confidence", "computer-confidence", "Five short games that teach the mouse, files, typing and staying safe.", "computer-confidence", "Play", alt="A list of beginner computer games"),
         item("Analog Instruments", "analog-instruments", "A working slide rule, abacus, sextant and more, with the mechanisms showing.", "analog-instruments", "Explore", alt="An index of historical instruments"),
-        item("Linocut Cutter", "linocut", "Turns a black and white drawing into a cutting file for a desktop CNC.", "CarbideCreateConverter", "Open", alt="A simulated carved block beside the print it makes"),
+        item("Linocut Cutter", "linocut", "Turns a black and white drawing into a cutting file for a desktop CNC.", "linocut-cutter", "Open", alt="A simulated carved block beside the print it makes"),
     ]),
     ("s3", "Put on a LOLIN S3 Mini Pro", "One small board with a tiny screen, three buttons and a motion sensor. Each project installs from its web page with a USB cable.", [
         item("Neon games", "neon-installer", "Seventeen games in three collections: arcade, Miami and space.", "neon-games", "Install", alt="Three neon game collections side by side"),
