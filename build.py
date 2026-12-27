@@ -14,6 +14,7 @@ def item(name, picture, text, repo, action="Open", url=None, alt=""):
 SECTIONS = [
     ("browser", "Open in your browser", "Nothing to buy or install.", [
         item("Ukulele Buddy", "ukulele-buddy", "Hear a song, strum along, or let it listen while you play.", "ukulele-buddy", "Play", alt="The songbook page with a drawing of a ukulele"),
+        item("Ridgeline", "ridgeline", "Pick a landscape and a band starts playing. Play or hum over it, and keep the bits you like.", "ridgeline", "Play", alt="A night desert drawn from the music, above two loops and the play controls"),
         item("MIDI Instruments", "midi-instruments", "Two synths, two grooveboxes and a light show. Plug in a MIDI keyboard or use your computer keys.", "midi-instruments", "Play", alt="A groovebox with lit pads, knobs and piano keys"),
         item("Compás", "compas", "A flamenco band you direct. Move palmas, cajón, guitar and bass through a song without losing the compás.", "compas", "Play", alt="A grid of glowing palmas, guitar and bass clips"),
         item("Singing Tools", "singing-tools", "Loop your voice, hum a ukulele song, or see your pitch. Five tools, and nothing is uploaded.", "singing-tools", "Sing", alt="Loops of a recorded voice playing in glowing tiles"),
