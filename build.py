@@ -15,6 +15,7 @@ SECTIONS = [
     ("browser", "Open in your browser", "Nothing to buy or install.", [
         item("Ukulele Buddy", "ukulele-buddy", "Hear a song, strum along, or let it listen while you play.", "ukulele-buddy", "Play", alt="The songbook page with a drawing of a ukulele"),
         item("MIDI Instruments", "midi-instruments", "Two synths, two grooveboxes and a light show. Plug in a MIDI keyboard or use your computer keys.", "midi-instruments", "Play", alt="A groovebox with lit pads, knobs and piano keys"),
+        item("Compás", "compas", "A flamenco band you direct. Move palmas, cajón, guitar and bass through a song without losing the compás.", "compas", "Play", alt="A grid of glowing palmas, guitar and bass clips"),
         item("Singing Tools", "singing-tools", "Loop your voice, hum a ukulele song, or see your pitch. Five tools, and nothing is uploaded.", "singing-tools", "Sing", alt="Loops of a recorded voice playing in glowing tiles"),
         item("Workday Seven", "workday-seven", "A seven-minute movement break you can do in your office with the door shut.", "workday-seven", "Start", alt="An illustrated office worker doing jumping jacks beside a closed door"),
         item("Computer Confidence", "computer-confidence", "Five short games that teach the mouse, files, typing and staying safe.", "computer-confidence", "Play", alt="A list of beginner computer games"),
