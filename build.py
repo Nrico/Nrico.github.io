@@ -23,6 +23,7 @@ SECTIONS = [
         item("Computer Confidence", "computer-confidence", "Five short games that teach the mouse, files, typing and staying safe.", "computer-confidence", "Play", alt="A list of beginner computer games"),
         item("Analog Instruments", "analog-instruments", "A working slide rule, abacus, sextant and more, with the mechanisms showing.", "analog-instruments", "Explore", alt="An index of historical instruments"),
         item("Linocut Cutter", "linocut", "Turns a black and white drawing into a cutting file for a desktop CNC.", "linocut-cutter", "Open", alt="A simulated carved block beside the print it makes"),
+        item("TinyTask", "tinytask", "Simple browser tools for everyday tasks: clean up text, fix spreadsheets and make documents.", "tinytask", "Open", "https://tinytask.tech/", alt="A cardboard desk illustration for TinyTask with a folder, clipboard and lamp"),
     ]),
     ("s3", "Put on a LOLIN S3 Mini Pro", "One small board with a tiny screen, three buttons and a motion sensor. Each project installs from its web page with a USB cable.", [
         item("Neon games", "neon-installer", "Seventeen games in three collections: arcade, Miami and space.", "neon-games", "Install", alt="Three neon game collections side by side"),
@@ -32,6 +33,7 @@ SECTIONS = [
         item("FM Worlds", "fm-worlds", "Music that writes itself. Tilt the board to steer it and listen on your phone.", "fm-worlds", "Install", alt="The board beside its glowing phone page"),
         item("Motion Garden", "motion-garden", "An instrument you play by moving it, with your phone as the speaker.", "motion-garden", "Install", alt="The board beside its phone page"),
         item("Molecule Sim", "molecule-sim", "Eleven little simulations of molecules, waves and patterns.", "molecule-sim", "Install", alt="Six colorful simulation screens"),
+        item("Spell Wand", "spell-wand", "An odd-shaped wand with an infrared tip for tracing spells at the parks, and lessons to train at home.", "spell-wand", "Install", alt="A LOLIN S3 Mini Pro board diagram showing its infrared tip and a Wingardium Leviosa spell screen"),
     ]),
     ("boards", "Put on other small screens", "Each page says which board to buy.", [
         item("Yellow Board Instruments", "cyd-instruments", "A touch piano, slide pad and drum pad that play through a Bluetooth speaker.", "cyd-instruments", "Install", alt="Three touch instruments on yellow boards"),
